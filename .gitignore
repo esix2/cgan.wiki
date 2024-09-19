@@ -1,4 +1,7 @@
+*
 *.html
 !*.md
 !.gitignore
+_Home.md
+
 
