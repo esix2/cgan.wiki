@@ -1,9 +1,9 @@
 This a wiki.
 
-# [HLS dataset](HLS.html)
-# [Nomenclature](Nomenclature.html)
-# [A test with header](Header.html)
-# [New](New.html)
+# [HLS dataset](HLS)
+# [Nomenclature](Nomenclature)
+# [A test with header](Header)
+# [New](New)
 
 
 
