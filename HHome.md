@@ -1,3 +1,3 @@
 Welcome to the cgan wiki!
 
-[Test](test)
+[TTest](test)
