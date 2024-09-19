@@ -1,10 +1,3 @@
----
-title: Nomenclature
----
-
-
-
-
 # SAR
 It stands forsynthetic aperture radar
 

@@ -1,10 +1,3 @@
----
-title: HLS Dataset
----
-
-
-
-
 # Harmonised Landsat Sentinel 2 (HLS)
 
 * Data offers observations approximately every two to three days.
